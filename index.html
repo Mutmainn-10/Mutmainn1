@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mutmainn Okoya — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <svg class="logo-svg" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- One Piece logo: stylized "MO" monogram in a geometric octagon -->
+        <polygon points="20,4 40,4 56,20 56,40 40,56 20,56 4,40 4,20" stroke="url(#logoGrad)" stroke-width="2" fill="none"/>
+        <polygon points="22,10 38,10 50,22 50,38 38,50 22,50 10,38 10,22" stroke="url(#logoGrad)" stroke-width="0.5" fill="none" opacity="0.4"/>
+        <!-- M -->
+        <path d="M14 38 L14 22 L21 33 L28 22 L28 38" stroke="url(#logoGrad)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- O -->
+        <ellipse cx="39" cy="30" rx="7" ry="8" stroke="url(#logoGrad)" stroke-width="2" fill="none"/>
+        <defs>
+          <linearGradient id="logoGrad" x1="0" y1="0" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#c0c0c0"/>
+            <stop offset="50%" stop-color="#f0f0f0"/>
+            <stop offset="100%" stop-color="#888"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <span class="logo-text">M.O</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-grid-lines"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Rutgers University Newark · MIS · Class of 2028</p>
+      <h1 class="hero-name reveal delay-1">Mutmainn<br/><span class="name-accent">Okoya</span></h1>
+      <p class="hero-tagline reveal delay-2">Automation Engineer · Data Analyst · Builder</p>
+      <div class="hero-cta reveal delay-3">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">Scroll</span>
+    </div>
+    <div class="hero-counter reveal delay-4">
+      <div class="stat">
+        <span class="stat-num" data-target="25">0</span><span class="stat-sym">+</span>
+        <p>Automations Built</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="50">0</span><span class="stat-sym">%</span>
+        <p>Manual Task Reduction</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="40">0</span><span class="stat-sym">%</span>
+        <p>Faster Lead Response</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">01 / About</div>
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <h2 class="section-heading">Building systems<br/>that <em>think ahead.</em></h2>
+        </div>
+        <div class="about-right reveal delay-1">
+          <p>I'm a Management Information Systems student at Rutgers University Newark with a passion for automating the mundane and visualizing the meaningful. From orchestrating 25+ end-to-end workflow automations at My Core Systems to building interactive Tableau dashboards, I create solutions that make operations smarter.</p>
+          <p>Outside of tech, I'm a photographer, a varsity baseball outfielder, and a robotics enthusiast — proof that I bring the same precision and creativity to everything I do.</p>
+          <div class="about-tags">
+            <span>Make.com Certified</span>
+            <span>MySQL</span>
+            <span>Tableau</span>
+            <span>HubSpot</span>
+            <span>API Integration</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">02 / Work & Projects</div>
+      <h2 class="section-heading reveal">Selected Experience</h2>
+      <div class="projects-list">
+
+        <div class="project-card reveal">
+          <div class="project-num">01</div>
+          <div class="project-body">
+            <div class="project-meta">Automation Engineer Intern · My Core Systems · 2025</div>
+            <h3 class="project-title">Workflow Automation Suite</h3>
+            <p class="project-desc">Designed and deployed 25+ end-to-end automations using Make.com for small-to-mid-sized clients. Integrated third-party APIs and AI tools into HubSpot CRMs, cutting manual work by 50% and slashing lead response time by 40%.</p>
+            <div class="project-tags">
+              <span>Make.com</span><span>HubSpot</span><span>API Integration</span><span>CRM</span>
+            </div>
+          </div>
+          <div class="project-impact">
+            <div class="impact-item"><strong>50%</strong><span>Manual tasks eliminated</span></div>
+            <div class="impact-item"><strong>30%</strong><span>Faster client onboarding</span></div>
+            <div class="impact-item"><strong>35%</strong><span>Support tickets reduced</span></div>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-1">
+          <div class="project-num">02</div>
+          <div class="project-body">
+            <div class="project-meta">Capstone Project · MIS · December 2025</div>
+            <h3 class="project-title">MySQL & Tableau Analytics Dashboard</h3>
+            <p class="project-desc">Imported and normalized an Excel dataset into MySQL Server. Wrote complex SQL queries to clean and transform multi-table data, then built interactive Tableau dashboards surfacing actionable trends for decision-making.</p>
+            <div class="project-tags">
+              <span>MySQL</span><span>Tableau</span><span>Excel</span><span>Data Visualization</span>
+            </div>
+          </div>
+          <div class="project-impact">
+            <div class="impact-item"><strong>SQL</strong><span>Multi-table queries</span></div>
+            <div class="impact-item"><strong>Tableau</strong><span>Interactive dashboards</span></div>
+            <div class="impact-item"><strong>ETL</strong><span>Data pipeline built</span></div>
+          </div>
+        </div>
+
+        <div class="project-card reveal delay-2">
+          <div class="project-num">03</div>
+          <div class="project-body">
+            <div class="project-meta">Leadership · NABA Tech Committee · Fall 2025–Present</div>
+            <h3 class="project-title">VP of Tech, NABA Newark</h3>
+            <p class="project-desc">Leading the technology committee for the National Association of Black Accountants at Rutgers Newark. Coordinating events, managing AV setups, driving company outreach, and maintaining seamless communication across the executive board.</p>
+            <div class="project-tags">
+              <span>Leadership</span><span>Event Ops</span><span>Community</span><span>Outreach</span>
+            </div>
+          </div>
+          <div class="project-impact">
+            <div class="impact-item"><strong>E-Board</strong><span>Executive leadership</span></div>
+            <div class="impact-item"><strong>Events</strong><span>Full AV coordination</span></div>
+            <div class="impact-item"><strong>NABA</strong><span>Community service</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">03 / Skills</div>
+      <h2 class="section-heading reveal">Tools & Capabilities</h2>
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h4>Developer Tools</h4>
+          <ul>
+            <li><span>Excel</span><div class="bar"><div class="bar-fill" data-w="90"></div></div></li>
+            <li><span>MySQL Server</span><div class="bar"><div class="bar-fill" data-w="80"></div></div></li>
+            <li><span>Tableau</span><div class="bar"><div class="bar-fill" data-w="78"></div></div></li>
+            <li><span>Make.com</span><div class="bar"><div class="bar-fill" data-w="92"></div></div></li>
+            <li><span>Microsoft Access</span><div class="bar"><div class="bar-fill" data-w="70"></div></div></li>
+            <li><span>Visual Studio Code</span><div class="bar"><div class="bar-fill" data-w="75"></div></div></li>
+          </ul>
+        </div>
+        <div class="skill-group reveal delay-1">
+          <h4>Professional Skills</h4>
+          <ul>
+            <li><span>Workflow Automation</span><div class="bar"><div class="bar-fill" data-w="92"></div></div></li>
+            <li><span>Data Analysis</span><div class="bar"><div class="bar-fill" data-w="82"></div></div></li>
+            <li><span>API Integration</span><div class="bar"><div class="bar-fill" data-w="80"></div></div></li>
+            <li><span>CRM Management</span><div class="bar"><div class="bar-fill" data-w="85"></div></div></li>
+            <li><span>Problem Solving</span><div class="bar"><div class="bar-fill" data-w="90"></div></div></li>
+            <li><span>Team Collaboration</span><div class="bar"><div class="bar-fill" data-w="88"></div></div></li>
+          </ul>
+        </div>
+        <div class="skill-group reveal delay-2">
+          <h4>Certifications</h4>
+          <div class="certs-list">
+            <div class="cert-badge"><span class="cert-dot"></span>Make Foundation</div>
+            <div class="cert-badge"><span class="cert-dot"></span>Make Basic</div>
+            <div class="cert-badge"><span class="cert-dot"></span>Make Intermediate</div>
+            <div class="cert-badge"><span class="cert-dot"></span>Make Advanced</div>
+          </div>
+          <h4 style="margin-top:2rem;">Coursework</h4>
+          <div class="certs-list">
+            <div class="cert-badge"><span class="cert-dot"></span>Computer Programming 101</div>
+            <div class="cert-badge"><span class="cert-dot"></span>Financial Accounting</div>
+            <div class="cert-badge"><span class="cert-dot"></span>Management Info Systems</div>
+            <div class="cert-badge"><span class="cert-dot"></span>Systems Analysis & Design</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">04 / Contact</div>
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <h2 class="section-heading">Let's build<br/>something <em>great.</em></h2>
+          <p>Open to internships, collaborations, and interesting projects. Drop me a line.</p>
+        </div>
+        <div class="contact-right reveal delay-1">
+          <a href="mailto:mutmainn10@gmail.com" class="contact-link">
+            <span class="contact-icon">✉</span>
+            <span>mutmainn10@gmail.com</span>
+          </a>
+          <a href="tel:+12012565908" class="contact-link">
+            <span class="contact-icon">✆</span>
+            <span>+1 (201) 256-5908</span>
+          </a>
+          <a href="https://www.linkedin.com/in/mutmainnokoya/" target="_blank" class="contact-link">
+            <span class="contact-icon">in</span>
+            <span>linkedin.com/in/mutmainnokoya</span>
+          </a>
+          <a href="#" class="btn-primary" style="margin-top:2rem;display:inline-block;">Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© 2026 Mutmainn Okoya</span>
+      <span>Rutgers University Newark · MIS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
